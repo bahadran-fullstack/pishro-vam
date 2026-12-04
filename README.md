@@ -6,8 +6,8 @@
 
 ## 🚀 دمو زنده
 
-- **سایت:** https://rasoolbahadran-stack.github.io/pishro-vam/
-- **پنل مدیریت:** https://rasoolbahadran-stack.github.io/pishro-vam/admin/ — نام کاربری: `admin` | رمز: `admin123`
+- **سایت:** https://bahadran-fullstack.github.io/pishro-vam/
+- **پنل مدیریت:** https://bahadran-fullstack.github.io/pishro-vam/admin/ — نام کاربری: `admin` | رمز: `admin123`
 
 ## ✨ امکانات
 

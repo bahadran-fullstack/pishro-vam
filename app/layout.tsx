@@ -5,7 +5,7 @@ import { SiteHeader } from '@/components/layout/SiteHeader';
 import { SiteFooter } from '@/components/layout/SiteFooter';
 import './globals.css';
 
-const SITE_URL = 'https://rasoolbahadran-stack.github.io/pishro-vam';
+const SITE_URL = 'https://bahadran-fullstack.github.io/pishro-vam';
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
